@@ -1,5 +1,9 @@
 # PaintCP 1.0
 
+## Anteprima
+
+![Interfaccia di PaintCP](docs/screenshots/interfaccia.png)
+
 Un Paint semplice per macOS, scritto in Rust con [egui/eframe](https://github.com/emilk/egui).
 Finestra unica, tela bianca, pochi strumenti essenziali ma completi: l'idea è quella del vecchio
 Paint di Windows, con in più i **livelli** e lo strumento **Fluidifica**.
